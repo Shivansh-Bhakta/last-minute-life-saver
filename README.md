@@ -54,27 +54,6 @@ Open [http://localhost:3000](http://localhost:3000) in Google Chrome.
 
 ---
 
-## Deploying to Google Cloud (Cloud Run)
-
-As required for evaluation, you can deploy this full-stack application directly to **Google Cloud Run** in a single terminal command using the Google Cloud CLI (no Dockerfile required).
-
-1. Install the [GCP CLI](https://cloud.google.com/sdk/docs/install) and log in:
-   ```bash
-   gcloud auth login
-   ```
-2. Set your active Google Cloud Project (ensure billing is active):
-   ```bash
-   gcloud config set project YOUR_PROJECT_ID
-   ```
-3. Run the deployment build command:
-   ```bash
-   gcloud run deploy tasks-app --source . --allow-unauthenticated --set-env-vars="GEMINI_API_KEY=your_gemini_api_key"
-   ```
-4. Once successfully deployed, Cloud Run will output your live URL:
-   `Service URL: https://tasks-app-xxxxxx-uc.a.run.app`
-
----
-
 ## Disclosures & Limitations
 
 > [!WARNING]
